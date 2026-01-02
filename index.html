@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Silver Watch Clock & Stopwatch</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CLOCK/STOPWATCH SECTIONS -->
+<div id="digitalClock" class="section">
+    <h1 id="digitalTime"></h1>
+</div>
+
+<div id="analogClock" class="section hidden">
+    <div class="watch-clock">
+        <div class="bezel"></div>
+        <div class="hand hour" id="hourHand"></div>
+        <div class="hand minute" id="minuteHand"></div>
+        <div class="hand second" id="secondHand"></div>
+        <div class="center"></div>
+    </div>
+</div>
+
+<div id="stopwatch" class="section hidden">
+    <div id="display">00:00:00.000</div>
+    <div class="buttons">
+        <button onclick="start()">Start</button>
+        <button onclick="pause()">Pause</button>
+        <button onclick="reset()">Reset</button>
+        <button onclick="lap()">Lap</button>
+    </div>
+    <ul id="laps"></ul>
+</div>
+
+<!-- TOGGLE BUTTONS -->
+<div class="menu">
+    <button onclick="showDigitalClock()">Digital Clock</button>
+    <button onclick="showAnalogClock()">Analog Watch</button>
+    <button onclick="showStopwatch()">Stopwatch</button>
+</div>
+
+<script src="clock.js"></script>
+<script src="stopwatch.js"></script>
+</body>
+</html>
